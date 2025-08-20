@@ -1,0 +1,92 @@
+.landingPage {
+  padding: 0;
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f3f4f6;
+  min-height: 100vh;
+}
+.hero {
+  background: linear-gradient(90deg, #2563eb 60%, #22c55e 100%);
+  padding: 3rem 1rem 2rem 1rem;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(34,197,94,0.08);
+}
+.hero h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2.4rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+.price {
+  font-size: 1.7rem;
+  font-weight: bold;
+  margin-bottom: 1.2rem;
+  color: #eab308;
+  background: rgba(0,0,0,0.08);
+  border-radius: 12px;
+  display: inline-block;
+  padding: 0.5rem 1.2rem;
+}
+.info {
+  max-width: 600px;
+  margin: 2.5rem auto 0 auto;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  padding: 2rem;
+  text-align: left;
+}
+.info h2 {
+  color: #2563eb;
+  margin-bottom: 1rem;
+}
+.info ul {
+  padding-left: 1.2rem;
+  margin-bottom: 1.2rem;
+}
+.info ul li {
+  font-size: 1.1rem;
+  margin-bottom: 0.6rem;
+}
+.descricao {
+  margin-bottom: 2rem;
+  font-size: 1.08rem;
+  color: #374151;
+}
+.actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  justify-content: center;
+}
+.btnBuyNow {
+  background-color: #22c55e;
+  color: #fff;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+.btnBuyNow:hover {
+  background-color: #16a34a;
+}
+.btnAddSubscription {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+.btnAddSubscription:hover {
+  background-color: #1d4ed8;
+}
